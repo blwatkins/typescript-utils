@@ -55,7 +55,7 @@
     "validate": "npm run lint:all && npm run docs && npm run build && npm test"
   },
   "dependencies": {
-    "typebox": "^1.4.3"
+    "typebox": "^1.4.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
